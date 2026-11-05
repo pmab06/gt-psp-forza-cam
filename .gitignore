@@ -1,0 +1,11 @@
+# The game itself and anything extracted from it
+*.iso
+*.cso
+*.BIN
+*.bin
+
+# Old, superseded and test cheat files
+psp_tempar/
+cheat_psp_*.db
+
+__pycache__/
